@@ -1,7 +1,7 @@
 [![GitHub followers](https://img.shields.io/github/followers/braedonsaunders?style=flat&label=Follow&color=black)](https://github.com/braedonsaunders)
 [![Stars](https://img.shields.io/github/stars/braedonsaunders?style=flat&label=Total%20Stars&color=black)](https://github.com/braedonsaunders)
 [![Twitter](https://img.shields.io/badge/-@braedonsaunders-000?style=flat&logo=x&logoColor=white)](https://x.com/braedonsaunders)
-
+[![committers.top badge](https://user-badge.committers.top/canada/braedonsaunders.svg)](https://user-badge.committers.top/canada/braedonsaunders)
 ---
 
 <table cellspacing="0" cellpadding="4">
