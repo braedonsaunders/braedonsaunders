@@ -113,6 +113,7 @@
 - [**Flux Gantry**](https://github.com/braedonsaunders/com.flux.gantry) — Financial analytics and AI advisor SuiteApp for NetSuite.
 - [**Flux Capture**](https://github.com/braedonsaunders/com.flux.capture) — NetSuite document capture SuiteApp.
 - [**VCF 4.0 FI parser**](https://github.com/braedonsaunders/vcf40-netsuite-fi-parser) — Visa Commercial Format 4.0 bank-file plug-in for NetSuite.
+- [**committed**](https://github.com/braedonsaunders/committed) — Uncapped GitHub rankings for every country and city: commits, merged PRs, reviews, reach, and a tunable score. [See the rankings](https://committed.top).
 
 ### BB Plugins
 - [**Reclaim**](https://github.com/braedonsaunders/bb-plugin-reclaim) — See where disk went, browse it, and get it back. Full-volume index, pressure alerts, and guarded cleanup for build caches, dependencies, and Docker.
